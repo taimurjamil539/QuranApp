@@ -1,0 +1,8 @@
+{
+  "surahs": [
+    { "number": 1, "nameAr": "ٱلْفَاتِحَة", "nameEn": "Al-Fatihah", "ayahCount": 7 }
+  ],
+  "ayahs": [
+    { "surahNumber": 1, "ayahNumber": 1, "arabic": "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "urdu": "شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے" }
+  ]
+}
